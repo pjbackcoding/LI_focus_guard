@@ -1,0 +1,39 @@
+/* =========================================
+   LINKEDIN FOCUS GUARD - STYLES
+   ========================================= */
+
+/* 1. HIDE THE FEED
+   We target multiple selectors to ensure the feed is hidden
+   even if LinkedIn updates their class names.
+*/
+
+/* The specific class provided */
+main.utrLhBqOdLacwtLYWCbvaTqJwYxMYcARs {
+    display: none !important;
+}
+
+/* Stable selectors based on aria-labels (French and English) */
+main[aria-label="Fil d’actualité principal"],
+main[aria-label="Main Feed"] {
+    display: none !important;
+}
+
+/* The scrolling container for the feed */
+.scaffold-finite-scroll {
+    display: none !important;
+}
+
+/* Hide individual updates just in case */
+.feed-shared-update-v2 {
+    display: none !important;
+}
+
+/* 2. HIDE NOTIFICATIONS
+   We specifically target the "Notifications" tab (Bell icon) to hide its red badge.
+   We explicitly AVOID hiding badges for "Network" (Réseau) and "Messaging" (Messagerie).
+*/
+
+/* Target the badge INSIDE the Notifications link */
+.global-nav__primary-item a[href*="notifications"] .notification-badge {
+    display: none !important;
+}

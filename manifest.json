@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "LinkedIn Focus Guard",
+    "version": "1.0",
+    "description": "Suppresses the LinkedIn feed and notification badges to improve focus.",
+    "content_scripts": [
+      {
+        "matches": ["*://*.linkedin.com/*"],
+        "css": ["styles.css"],
+        "run_at": "document_start"
+      }
+    ]
+  }
